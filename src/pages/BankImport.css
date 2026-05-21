@@ -1,0 +1,52 @@
+.bank-page {
+  padding: 24px;
+  color: #fff;
+}
+
+.page-title {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.upload-card {
+  background: #111827;
+  padding: 24px;
+  border-radius: 12px;
+  max-width: 500px;
+}
+
+.file-box {
+  display: block;
+  padding: 14px;
+  background: #1f2937;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.file-box input {
+  display: none;
+}
+
+.file-preview {
+  background: #1f2937;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #6366f1;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #374151;
+  cursor: not-allowed;
+}

@@ -1,0 +1,88 @@
+.dashboard { max-width: 1100px; }
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.stat-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: border-color 0.2s;
+}
+.stat-card:hover { border-color: var(--border-light); }
+.stat-card.income { border-left: 3px solid var(--green); }
+.stat-card.obligations { border-left: 3px solid var(--blue); }
+.stat-card.positive { border-left: 3px solid var(--green); }
+.stat-card.negative { border-left: 3px solid var(--red); }
+.stat-card.danger { border-left: 3px solid var(--red); }
+.stat-card.safe { border-left: 3px solid var(--green); }
+
+.stat-icon {
+  width: 40px; height: 40px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-secondary);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.stat-info { display: flex; flex-direction: column; gap: 0.25rem; }
+.stat-label { font-size: 0.75rem; color: var(--text-muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+.stat-value { font-size: 1.3rem; font-weight: 800; }
+
+/* Health card */
+.health-card { margin-bottom: 1.25rem; }
+.health-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; }
+.health-title { font-weight: 600; font-size: 0.9rem; }
+.health-percent { font-weight: 700; font-size: 0.9rem; }
+.health-bar-track { height: 8px; background: var(--bg-secondary); border-radius: 4px; overflow: hidden; margin-bottom: 0.5rem; }
+.health-bar-fill { height: 100%; border-radius: 4px; transition: width 0.8s ease; }
+.health-labels { display: flex; justify-content: space-between; font-size: 0.75rem; color: var(--text-muted); }
+
+/* Dashboard grid */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.section-title { font-size: 0.9rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-secondary); }
+
+/* Deadline list */
+.deadline-list { display: flex; flex-direction: column; gap: 0.5rem; }
+.deadline-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-secondary);
+}
+.deadline-icon { font-size: 1.2rem; flex-shrink: 0; }
+.deadline-info { flex: 1; display: flex; flex-direction: column; gap: 0.15rem; }
+.deadline-title { font-size: 0.875rem; font-weight: 600; }
+.deadline-date { font-size: 0.75rem; color: var(--text-muted); }
+.deadline-right { display: flex; flex-direction: column; align-items: flex-end; gap: 0.25rem; }
+.deadline-amount { font-size: 0.875rem; font-weight: 700; }
+
+/* Invoice alert */
+.invoice-alert {
+  background: rgba(59, 130, 246, 0.08);
+  border-color: rgba(59, 130, 246, 0.3);
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 900px) {
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .dashboard-grid { grid-template-columns: 1fr; }
+}
